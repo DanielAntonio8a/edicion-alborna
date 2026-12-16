@@ -1,0 +1,21 @@
+{
+  "fps": 30,
+  "grafica_fps": 15,
+  "paleta": "casa",
+  "clips": [
+    {"archivo":"telefono.mp4", "entrada":0, "salida":2, "zoom":1, "ajuste":"llenar"},
+    {"archivo":"telefono.mp4", "entrada":2.2, "salida":4.2, "zoom":1.12, "ajuste":"llenar", "centro_x":0.45},
+    {"archivo":"receta.mp4", "entrada":0, "salida":2.5, "ajuste":"encajar", "mudo":true}
+  ],
+  "rotulos": [
+    {"inicio":0.4,"fin":1.85,"texto":"¿CUÁNTA AGUA?","y":0.23},
+    {"inicio":4.2,"fin":6.1,"texto":"AHÍ ESTABA","papel":true,"y":0.29,"balanceo":false}
+  ],
+  "subtitulos": [
+    {"inicio":0.1,"fin":1.95,"texto":"Ma, ¿cuánta agua le pongo?"},
+    {"inicio":2,"fin":3.9,"texto":"¿Otra vez, mijo?"}
+  ],
+  "sonidos": [
+    {"archivo":"papel.wav","inicio":4.2,"ganancia_db":-18}
+  ]
+}
