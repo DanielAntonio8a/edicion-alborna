@@ -1,0 +1,7 @@
+/.gitattributes export-ignore
+/README.md export-ignore
+/prompt-maestro.md export-ignore
+/tests export-ignore
+*.zip binary export-ignore
+*.skill binary export-ignore
+*.plugin binary export-ignore

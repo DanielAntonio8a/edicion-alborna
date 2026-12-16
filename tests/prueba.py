@@ -6,7 +6,7 @@ import sys
 import tempfile
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1] / "edicion-alborna"
+ROOT = Path(__file__).resolve().parents[1]
 PY = [sys.executable,"-B"]
 M = PY+[str(ROOT/"scripts/montar.py")]
 A = PY+[str(ROOT/"scripts/analizar.py")]

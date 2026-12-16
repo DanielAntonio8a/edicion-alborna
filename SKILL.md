@@ -1,6 +1,6 @@
 ---
 name: edicion-alborna
-description: "Crea ideas, ganchos, guiones hablados, planes de rodaje y ediciones para Reels, TikTok y Shorts. Usa esta skill cuando pidan storytelling al estilo de Julián Alborná, retención, edición vertical con collage, recortes de papel, sombras, halftone, subtítulos o montaje local de clips con FFmpeg. Prioriza grabaciones reales, temas y colores variados, humor y relatos originales. Permite analizar referencias, revisar un guion y renderizar con archivos y herramientas locales disponibles."
+description: "Crea ideas y guiones para Reels, TikTok y Shorts. Úsala para storytelling inspirado en Julián Alborná, rodaje real y montaje con collage, subtítulos y FFmpeg."
 ---
 
 # Edición Alborná · Dirección, guion y montaje
