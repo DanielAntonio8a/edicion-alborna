@@ -36,6 +36,19 @@ Para una serie conserva un rasgo reconocible, por ejemplo el borde del papel o l
 - **Ritmo y emoción.** En [la escena de la receta](ejemplos.md), prueba una base instrumental suave para dar ritmo a las preguntas breves. Hazla entrar al mostrar el arroz servido (13 s) y retírala cuando el hijo se sienta (21 s), antes de «¿Cómo te fue hoy, ma?». Deja que se oigan la respiración y la respuesta. Si la música adelanta el giro, quítala.
 - **Mezcla.** Prueba −18 dB de ganancia inicial para los efectos y ajusta de oído. Baja la música bajo la narración y suaviza las entradas y salidas que produzcan clics. Compara con y sin cada pista en altavoz de celular y audífonos. Evita saturación y conserva las pausas expresivas.
 
+### Qué poner en la columna «sonido y corte»
+
+Escoge solo las filas que resuelvan algo en la escena. Estos son tiempos de ejemplo y ajustes iniciales sobre los archivos. Recalcula los tiempos después de cada corte y escucha la mezcla antes de darla por buena.
+
+| Momento y motivo | Acción de edición | Qué escuchar |
+|---|---|---|
+| 0–2 s · Gancho verbal | Abre con voz y ambiente real. Si hay un ruido constante, toma una muestra del ambiente y prueba una reducción leve en una copia | Compara con el original. Si la voz queda metálica o pierde consonantes, reduce el procesamiento |
+| 4,20–4,45 s · Aparece una nota de papel | Alinea un roce de papel propio a −18 dB con el primer cuadro visible. Omítelo si ya se oye el papel en la toma | Si tapa una sílaba, baja 3 dB y vuelve a escuchar |
+| 7,80–8,10 s · Un objeto se transforma con IA | Prueba un barrido corto propio que termine justo al aparecer la nueva forma a los 8,10 s. Empieza a −22 dB | Si el cambio se entiende mejor con el sonido directo del objeto, quita el barrido |
+| 13–21 s · Secuencia de preguntas | Prueba percusión instrumental suave a −26 dB, con entrada de 0,2 s. Si compite con la voz, baja otros 4 dB durante la frase y recupera el nivel en la pausa. Inicia la salida a los 20,6 s | A los 21 s deben quedar solo las voces y el ambiente. Conserva la respiración antes del remate |
+
+En el plan incluye solo audios locales disponibles. Anota aparte lo pendiente, por ejemplo «grabar un roce de papel de 0,25 s cerca del micrófono». Para fundidos y cambios de volumen consulta [el manual de ejecución](ejecucion.md). Si una referencia usa una canción viral, identifica dónde se corta el pulso y crea el contraste con un recurso propio o verificado.
+
 **Cómo verificar un audio «sin copyright».** Prioriza efectos grabados por ti y música original propia sin muestras ajenas. Para recursos de terceros, comprueba en la fuente original que sean de dominio público o CC0. En música verifica por separado la composición y la grabación concreta. Una obra antigua puede tener una grabación reciente protegida. Las etiquetas «gratis», «royalty-free» o «sin copyright» por sí solas no acreditan esos derechos.
 
 Guarda en las notas de entrega el archivo, autor si consta, enlace a la fuente y declaración de derechos de cada recurso externo. Si falta evidencia, prescinde de esa pista y usa sonido directo limpio o silencio. Revisa también si se coló música de fondo durante el rodaje.

@@ -52,6 +52,12 @@ Consulta las guías oficiales de [Claude](https://support.claude.com/es/articles
 
 > /edicion-alborna Quiero 30 segundos sobre dos amigos que ya no se escriben. Solo puedo salir yo. Empieza como comedia y termina con algo que duela un poco. Dame tres arranques, el guion limpio y las tomas en orden de rodaje.
 
+**Tendencias de videos hechos con IA**
+
+> /edicion-alborna Vendo café y tengo tomas del molino y la finca. ¿Cómo harías un Reel que sorprenda en los primeros dos segundos?
+
+En encargos creativos, la skill busca formatos recientes en las redes que pueda consultar, enlaza los ejemplos y te pregunta cómo adaptarlos. Si el entorno carece de acceso a redes, ofrece una idea sin afirmar que está en tendencia. Puedes elegir entre una recreación con IA y una solución de rodaje real. El render local con FFmpeg trabaja con archivos ya disponibles.
+
 **Edición local**
 
 > /edicion-alborna Revisa los clips que te indico de la carpeta material. Arma un primer corte vertical. Conserva la pausa antes de la última respuesta, usa la voz original y dos rótulos como máximo. Si puedes ejecutar FFmpeg, genera una previa, comprueba el resultado y entrega el plan. No sobrescribas los originales.
@@ -63,6 +69,7 @@ Para ideas y guiones basta con la skill. Para renderizar, el entorno necesita ar
 - [Prompt maestro para copiar sin instalar](prompt-maestro.md)
 - [Análisis de Julián Estrada Alborná y fuentes con minutos](references/lectura.md)
 - [Doce ideas de partida y siete formas de contarlas](references/historias.md)
+- [Búsqueda de tendencias de videos hechos con IA y propuestas para el creador](references/tendencias-ia.md)
 - [Rodaje, paletas y diseño sonoro](references/montaje.md)
 - [Comandos, configuración y límites del render](references/ejecucion.md)
 - [Plan JSON editable de ejemplo](assets/plan.ejemplo.json)
