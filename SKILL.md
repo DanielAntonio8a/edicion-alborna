@@ -40,11 +40,14 @@ Sigue [la guía visual y sonora](references/montaje.md). Para ejecutar un montaj
 
 Entrega una tabla con **tiempo · voz o pausa · plano y acción · rótulo o gráfico · sonido y corte**. Agrupa las tomas que comparten ángulo. Elige una paleta motivada por un objeto real y una alternativa. Cambia de paleta entre historias. No encadenes efectos que distraigan de la expresión de un rostro. Diferencia los rótulos de énfasis de los subtítulos completos.
 
-Al producir un archivo, comprueba que clips y efectos son locales y que las herramientas existen. Conserva los originales. Distingue el tiempo de fuente del tiempo de salida. Revisa el primer fotograma, cada corte relevante, la pausa decisiva y el último plano. Si no puedes oír, declara pendiente la escucha. No publiques ni subas videos, tomas ni planes del usuario sin una orden específica.
+**Efectos sonoros y música.** Añádelos solo si ayudan a entender una acción, marcan un giro o sostienen la emoción. Si la voz, el ambiente o el silencio ya lo consiguen, déjalos solos. En «sonido y corte» indica qué entra, cuándo sale y para qué. Prioriza sonidos propios. Para efectos y música de terceros usa solo dominio público o CC0 verificables, tanto para la composición como para la grabación. Si dudas de los derechos, omite el recurso.
+
+Al producir un archivo, comprueba que clips, efectos y música son locales y que las herramientas existen. Conserva los originales. Distingue el tiempo de fuente del tiempo de salida. Revisa el primer fotograma, cada corte relevante, la pausa decisiva y el último plano. Si no puedes oír, declara pendiente la escucha. No publiques ni subas videos, tomas ni planes del usuario sin una orden específica.
 
 ## Prueba final
 
 - ¿Se entiende qué acaba de pasar con el volumen apagado? ¿La voz cuenta una historia sin depender del adorno?
+- ¿Se oye cada palabra al añadir la música y los efectos? Compara con la versión sin ellos, quita lo que distraiga y comprueba la procedencia de cada audio añadido.
 - ¿El público descubre algo antes de que se lo expliques? ¿La última imagen resuelve exactamente la primera pregunta?
 - ¿Se puede rodar lo escrito con el equipo disponible? ¿Hay una alternativa física a cualquier efecto complejo?
 - ¿Hay una cifra, experimento, testimonio o causalidad sin sustento? Comprueba, matiza o elimina. No uses pseudociencia para fabricar un giro.

@@ -44,7 +44,9 @@ Copia el ejemplo a la carpeta de trabajo o modifica una copia del plan generado.
 | `rotulos` | Cada objeto requiere `inicio` y `fin` en tiempo de **montaje** y solo un `texto` o una `imagen` local. El PNG con transparencia conserva la silueta. Admite WebP o JPEG estático. El texto usa mayúsculas |
 | Posición y aspecto | `x` e `y` son el centro como fracción del lienzo. `papel: true` cambia el relleno. `balanceo: false` fija la capa. `ancho` de imagen va de 0.1 a 0.72, sin agrandar el original |
 | `subtitulos` | Lista cronológica sin solapes con `inicio`, `fin` y `texto` sobre el montaje. Usa `\n` para dos líneas. Escribe SRT si hay entradas. `--incrustar` lo dibuja también en el MP4 |
-| `sonidos` | Lista de archivos de audio con `archivo` e `inicio` en el montaje. Admite `duracion` y `ganancia_db`, por defecto −18. La ganancia debe estar entre −80 y 0. No se descargan sonidos |
+| `sonidos` | Lista opcional de efectos y música locales con `archivo` e `inicio` en el montaje. Admite `duracion` en segundos y `ganancia_db` entre −80 y 0 dB (por defecto −18 dB). No se descargan sonidos |
+
+Verifica la [procedencia de cada audio](montaje.md) antes de incluirlo. Por ejemplo, `{"archivo":"base.wav","inicio":1,"duracion":3,"ganancia_db":-26}` reproduce los primeros tres segundos de la base del segundo 1 al 4 del montaje. El script aplica una ganancia fija por entrada. Si necesitas fundidos o bajar la música solo durante una frase, prepara una copia con esos cambios antes de mezclar.
 
 **Recalcular tiempos después de cada corte.** Para una palabra dentro de una toma conservada, suma las duraciones de las tomas anteriores redondeadas al cuadro más cercano y añade el tiempo de origen menos la entrada de la toma. Si conservas 0–2 y 4–7, una palabra en 4,5 pasa a 2,5. Una palabra cortada se descarta o se restaura su toma. Si una frase atraviesa dos tomas, divídela y repásala. El render aproxima tiempos al cuadro de salida. Verifica A/V si la fuente tiene arranques desfasados, velocidad variable, HDR o pistas múltiples. Selecciona la primera pista de cada tipo.
 

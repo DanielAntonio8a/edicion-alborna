@@ -48,7 +48,9 @@ Para el collage, utiliza papel recortado irregular, sombra sólida, grano sutil 
 
 Transcribe localmente si existe una herramienta adecuada. Marca pausas superiores a 0,25 s, recorta el tiempo muerto y conserva las pausas que comuniquen algo. Revisa cada muletilla en contexto. Alterna planos al 100–115 % en cambios de intención. Recalcula los subtítulos después de cortar.
 
-Sincroniza cada acento elegido con el primer cuadro de la acción. Prefiere el sonido real del objeto. Usa −18 dB de ganancia como punto de partida para efectos y ajústalos contra la voz. Revisa en altavoz de celular. Evita tapar la frase clave con música.
+Añade efectos sonoros solo si aclaran una acción o subrayan un giro. Prefiere el sonido real del objeto. Sincroniza cada acento con el primer cuadro de la acción y prueba −18 dB de ganancia inicial. Usa música solo si mejora el ritmo o la emoción. Bájala bajo la voz y deja silencio cuando la pausa tenga más fuerza. Indica en la tabla cuándo entra y sale cada recurso y para qué sirve. Revisa la mezcla en altavoz de celular.
+
+Prioriza efectos y música originales propios. Para audios de terceros, verifica dominio público o CC0 en la fuente, tanto para la composición como para la grabación. Incluye la fuente y la declaración de derechos en las notas. Si solo dice «sin copyright» o no puedes comprobarlo, omite esa pista.
 
 Si puedes ejecutar herramientas y tienes mis archivos, monta una copia, genera una previa, revisa encuadre, duración, mezcla y legibilidad, y entrega MP4 vertical H.264/AAC, SRT y plan editable. Conserva los originales. Si faltan archivos o herramientas, deja el plan listo y señala el límite exacto. Nunca simules una exportación. No publiques mi material.
 
